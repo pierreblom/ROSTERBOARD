@@ -1,0 +1,175 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Mobile-friendly improvements */
+@media (max-width: 768px) {
+  /* Ensure minimum touch target size */
+  button, 
+  [role="button"],
+  input[type="button"],
+  input[type="submit"],
+  input[type="reset"] {
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  /* Improve text readability on mobile */
+  body {
+    font-size: 16px; /* Prevents zoom on iOS */
+  }
+
+  /* Better scrolling on mobile */
+  .overflow-auto,
+  .overflow-y-auto {
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* Prevent horizontal scroll on mobile */
+  .container {
+    overflow-x: hidden;
+  }
+}
+
+/* Focus styles for better accessibility */
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #8b5cf6;
+  outline-offset: 2px;
+}
+
+/* Smooth transitions */
+* {
+  transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+/* Ensure text visibility and readability - DARKER TEXT */
+.text-gray-900 {
+  color: #000000 !important;
+  font-weight: 600;
+}
+
+.text-gray-700 {
+  color: #1f2937 !important;
+  font-weight: 500;
+}
+
+.text-gray-500 {
+  color: #374151 !important;
+  font-weight: 500;
+}
+
+.text-gray-600 {
+  color: #1f2937 !important;
+  font-weight: 500;
+}
+
+/* Ensure proper contrast for all text elements - DARKER */
+h1, h2, h3, h4, h5, h6 {
+  color: #000000 !important;
+  font-weight: 700;
+}
+
+p, span, div {
+  color: inherit;
+}
+
+/* Make all text darker by default */
+* {
+  color: #000000 !important;
+}
+
+/* Override for specific elements that should be lighter */
+.text-gray-400 {
+  color: #374151 !important;
+}
+
+.text-gray-300 {
+  color: #4b5563 !important;
+}
+
+/* Ensure shift titles and descriptions are very dark */
+.font-medium {
+  color: #000000 !important;
+  font-weight: 600 !important;
+}
+
+.text-sm {
+  color: #000000 !important;
+  font-weight: 500 !important;
+}
+
+.text-xs {
+  color: #1f2937 !important;
+  font-weight: 500 !important;
+}
+
+/* Force text visibility in case of any CSS conflicts */
+.text-black {
+  color: #000000 !important;
+}
+
+.text-white {
+  color: #ffffff !important;
+}
+
+/* Specific overrides for shift management text */
+.font-medium.text-gray-900 {
+  color: #000000 !important;
+  font-weight: 700 !important;
+}
+
+.text-xs.text-gray-500 {
+  color: #000000 !important;
+  font-weight: 600 !important;
+}
+
+/* Make all text in the roster view very dark */
+.bg-white .text-gray-900,
+.bg-white .text-gray-700,
+.bg-white .text-gray-500,
+.bg-white .text-gray-600 {
+  color: #000000 !important;
+  font-weight: 600 !important;
+}
+
+/* Ensure shift titles are bold and black */
+h3.font-medium,
+h4.font-medium {
+  color: #000000 !important;
+  font-weight: 700 !important;
+  text-shadow: none !important;
+}
+
+/* Make descriptions very dark */
+p.text-xs {
+  color: #000000 !important;
+  font-weight: 600 !important;
+}

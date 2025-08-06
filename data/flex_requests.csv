@@ -1,0 +1,4 @@
+id,employee_id,shift_id,date,request_type,status,reason,unit_id,period_id
+1,1,2,2024-01-20,swap,pending,Need to swap shifts,1,1
+2,3,4,2024-01-22,time_off,pending,Doctor appointment,2,4
+3,2,1,2024-01-25,swap,approved,Family emergency,1,1 
